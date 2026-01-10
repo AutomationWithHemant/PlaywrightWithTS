@@ -27,8 +27,3 @@ test("UnSuccesful Login verification",async({page,browserName})=>{
     await expect(page.locator('#shopping_cart_container a')).toBeVisible(); //10sec
 });
 
-test("Login verification",async({page,browserName})=>{
-    test.setTimeout(50000)
-    await page.goto("https://www.saucedemo.com/");
-    await page.locator('[data-test="username"]').fill("standard_user_wrong");//30sec
-  });
